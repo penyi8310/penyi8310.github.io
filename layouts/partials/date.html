@@ -1,0 +1,7 @@
+{{- $format := .Format -}}
+{{- if in $format "2006" -}}
+  {{- $format = "2006/01/02" -}}
+{{- else if not (.Date | time.Format "Jan") -}}
+  {{- $format = replace $format "Jan" "01" -}}
+{{- end -}}
+{{- return (.Date | time.Format $format) -}}

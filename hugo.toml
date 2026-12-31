@@ -1,6 +1,6 @@
 baseURL = "https://penyi8310.github.io/"
 locale = "zh-TW"
-title = "My Blog"
+title = "PenYi"
 theme = "Hugo-Octopress"
 hasCJKLanguage = true        # 正確計算中文字數和摘要
 
@@ -12,14 +12,15 @@ hasCJKLanguage = true        # 正確計算中文字數和摘要
 
 [params]
   author = "penyi"
-  subtitle = "Subtitle"
+  subtitle = ""
   truncate = true            # 首頁只顯示摘要
-  sidebarRecentLimit = 5     # 側欄顯示最近 5 篇
+  sidebarRecentLimit = 15     # 側欄顯示最近 5 篇
   sidebarHeader = "About"
-  sidebarText = "Hello"
+  sidebarText = ""
   github = "https://github.com/penyi8310"
   rss = true
   disableGoogleFonts = true
+  disableReadingTime = true   # 不顯示閱讀時間
 
 [markup.highlight]
   style = "solarized-dark"   # 程式碼配色

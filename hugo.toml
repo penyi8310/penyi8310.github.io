@@ -1,0 +1,25 @@
+baseURL = "https://penyi8310.github.io/"
+locale = "zh-TW"
+title = "My Blog"
+theme = "Hugo-Octopress"
+hasCJKLanguage = true        # 正確計算中文字數和摘要
+
+[pagination]
+  pagerSize = 6              # 每頁文章數
+
+[permalinks]
+  post = "/blog/:year-:month-:day-:contentbasename/"   # 網址用檔名，不用中文標題
+
+[params]
+  author = "penyi"
+  subtitle = "Subtitle"
+  truncate = true            # 首頁只顯示摘要
+  sidebarRecentLimit = 5     # 側欄顯示最近 5 篇
+  sidebarHeader = "About"
+  sidebarText = "Hello"
+  github = "https://github.com/penyi8310"
+  rss = true
+  disableGoogleFonts = true
+
+[markup.highlight]
+  style = "solarized-dark"   # 程式碼配色
